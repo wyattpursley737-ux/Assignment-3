@@ -1,0 +1,9 @@
+{
+  "global_step": 80000,
+  "eval_episodes": 20,
+  "return_mean": 500.0,
+  "return_std": 0.0,
+  "return_min": 500.0,
+  "return_max": 500.0,
+  "episode_len_mean": 500.0
+}

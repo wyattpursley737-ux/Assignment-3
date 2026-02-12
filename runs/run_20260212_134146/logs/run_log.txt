@@ -1,0 +1,18 @@
+=== RL Training Run Log ===
+App: PoleMaster
+Env: CartPole-v1
+Algorithm: DQN
+Seed: 42
+Total env steps: 80000
+Replay capacity: 100000
+Min replay size: 2000
+Batch size: 64
+Gamma: 0.99
+Learning rate: 0.001
+Target update every (steps): 1000
+Eval every (steps): 10000
+Elapsed seconds: 151.30
+
+Artifacts:
+- train_metrics.csv: runs\run_20260212_134146\train_metrics.csv
+- plots/: runs\run_20260212_134146\plots

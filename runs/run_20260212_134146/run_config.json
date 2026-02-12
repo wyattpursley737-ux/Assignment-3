@@ -1,0 +1,22 @@
+{
+  "app_name": "PoleMaster",
+  "environment_id": "CartPole-v1",
+  "seed": 42,
+  "total_env_steps": 80000,
+  "gamma": 0.99,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "replay_capacity": 100000,
+  "min_replay_size": 2000,
+  "target_update_every_steps": 1000,
+  "train_every_steps": 1,
+  "grad_clip_norm": 10.0,
+  "eps_start": 1.0,
+  "eps_end": 0.05,
+  "eps_decay_steps": 40000,
+  "eval_every_steps": 10000,
+  "eval_episodes": 20,
+  "moving_avg_window": 50,
+  "run_dir": "runs\\run_20260212_134146",
+  "algorithm": "DQN"
+}
